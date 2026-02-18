@@ -1,0 +1,16 @@
+@FluentValidation_HostAddress = http://localhost:5244
+
+POST {{FluentValidation_HostAddress}}/
+Accept: application/json
+Content-Type: application/json
+{
+  "name":"aabbs",
+  "email":"aaa@aaa.com",
+  "fullname":"aas",
+  "confirmfullname":"aas",
+  "publishedat":"2026-01-13T13:00:00Z",
+  "image":{
+    "url":"aa",
+    "filename":"aaa"
+  }
+}
